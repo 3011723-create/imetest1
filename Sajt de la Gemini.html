@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beograd - Gradske opštine i naselja</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #003366;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+        }
+        .lista-opstina {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .kartica {
+            background-color: #f9fbfd;
+            border: 1px solid #d1d9e6;
+            border-radius: 6px;
+            padding: 15px;
+        }
+        .kartica h3 {
+            margin-top: 0;
+            color: #1a5276;
+        }
+        .kartica p {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: #555;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Grad Beograd</h1>
+        <p>Pregled najpoznatijih delova grada, prigradskih centara i gradskih opština</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Najveće gradske opštine (Uže jezgro)</h2>
+            <p>Grad Beograd se administrativno sastoji od 17 gradskih opština. Ovo su najnaseljenije centralne opštine i njihova glavna naselja:</p>
+            
+            <div class="lista-opstina">
+                <div class="kartica">
+                    <h3>Novi Beograd</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Blokovi, Bežanijska kosa, Fontana, Belvil, Ušće.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Zemun</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Gardoš, Batajnica, Altina, Zemun Polje, Galenika.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Palilula</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Karaburma, Borča, Krnjača, Ovča, Padinska Skela, Višnjica.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Voždovac</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Banjica, Kumodraž, Autokomanda, Braće Jerković, Ripanj.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Čukarica</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Banovo brdo, Žarkovo, Cerak, Sremčica, Umka, Ostružnica.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Zvezdara</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Mirijevo, Lion, Vukov spomenik, Mali Mokri Lug.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Rakovica</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Vidikovac, Kanarevo brdo, Miljakovac, Labudovo brdo, Resnik.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Stari grad</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Dorćol, Skadarlija, Kalemegdan, Terazije, Knez Mihailova.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Vračar</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Slavija, Crveni krst, Čubura, Hram Svetog Save.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Savski venac</h3>
+                    <p><strong>Poznata naselja i delovi:</strong> Dedinje, Senjak, Topčider, Beograd na vodi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 30px;">
+            <h2>Najveći prigradski gradovi i opštine</h2>
+            <p>U širem području Grada Beograda nalaze se prigradske opštine koje imaju sopstvena gradska jezgra i okolna sela:</p>
+
+            <div class="lista-opstina">
+                <div class="kartica">
+                    <h3>Obrenovac</h3>
+                    <p><strong>Glavna naselja:</strong> Barič, Zvečka, Stubline, Grabovac, Draževac.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Lazarevac</h3>
+                    <p><strong>Glavna naselja:</strong> Veliki Crljeni, Stepojevac, Vreoci, Rudovci.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Mladenovac</h3>
+                    <p><strong>Glavna naselja:</strong> Selo Mladenovac, Kovačevac, Međulužje, Vlaška.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Grocka</h3>
+                    <p><strong>Glavna naselja:</strong> Kaluđerica, Vinča, Leštane, Vrčin, Boleč, Ritopek.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Surčin</h3>
+                    <p><strong>Glavna naselja:</strong> Dobanovci, Jakovo, Boljevci, Bečmen, Progar.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Barajevo</h3>
+                    <p><strong>Glavna naselja:</strong> Vranić, Meljak, Baćevac, Guncati, Beljina.</p>
+                </div>
+                <div class="kartica">
+                    <h3>Sopot</h3>
+                    <p><strong>Glavna naselja:</strong> Ralja, Mali Požarevac, Nemenikuće, Rogača.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Informativni portal o Beogradu</p>
+    </footer>
+
+</body>
+</html>
